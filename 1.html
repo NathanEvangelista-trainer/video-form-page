@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video and Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+  }
+  #formLink {
+    margin-top: 30px;
+    font-size: 20px;
+    display: none; /* hidden until timer ends */
+  }
+  #formLink a {
+    text-decoration: none;
+    color: white;
+    background-color: #4CAF50;
+    padding: 12px 24px;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Watch the video completely to access the form</h1>
+
+<!-- Video link -->
+<p>
+  <a href="https://drive.google.com/file/d/1lCyCyxyN8LPNpq9LgTpAD_Um_fD3kXDk/view?usp=sharing" target="_blank">
+    Click here to watch the video
+  </a>
+</p>
+
+<!-- Form link (appears after 1 minute) -->
+<div id="formLink">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSed0JaigUSDixFkDKv4ePFTbTQ3lyNTJSXqbG0QZkQ1gaRsww/viewform?usp=sharing&ouid=114880670185705612156" target="_blank">
+    Click here to fill the form
+  </a>
+</div>
+
+<script>
+// Time in seconds before form link appears
+const delaySeconds = 60; // 1 minute
+
+// Show the form link after 60 seconds
+setTimeout(() => {
+  document.getElementById('formLink').style.display = 'block';
+}, delaySeconds * 1000);
+</script>
+
+</body>
+</html>
